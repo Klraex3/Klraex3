@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Klraex3
-- 👀 I’m a Web Developer
+- 👀 I’m a AI/ML Developer
 - 🏎️ Avid Motorsports Fan
 - 📺 I like Anime
 - 📷 Check my stuff at www.instagram.com/your.art.senpai
