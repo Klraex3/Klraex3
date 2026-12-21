@@ -26,7 +26,7 @@ text{font-family:'Press Start 2P','JetBrains Mono',Consolas,'Courier New',monosp
 <ellipse cx="137" cy="266" rx="62" ry="7" fill="#00ff9c" opacity=".18"/>
 <text class="tag" x="137" y="300" text-anchor="middle" fill="#00ff9c">◆ NEURAL MAGE ◆</text>
 <text class="h1" x="290" y="100" filter="url(#glow)">PARTH GUPTA</text>
-<text class="sm" x="290" y="128">GUILD <tspan fill="#00d9ff">HABILELABS</tspan>   REGION <tspan fill="#00d9ff">INDIA</tspan>   LVL <tspan fill="#ffbd2e">24</tspan></text>
+<text class="sm" x="290" y="128">GUILD <tspan fill="#00d9ff">INFOSYS</tspan>   REGION <tspan fill="#00d9ff">INDIA</tspan>   LVL <tspan fill="#ffbd2e">24</tspan></text>
 <rect x="290" y="150" width="480" height="16" fill="#1b2230"/>
 <rect x="290" y="150" width="480" height="16" fill="url(#xp)" clip-path="url(#xpc)"/>
 <rect x="290" y="150" width="480" height="16" fill="none" stroke="#30363d"/>

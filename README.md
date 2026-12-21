@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Klraex3&label=PLAYERS%20JOINED&color=ff2e88&style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/CLASS-NEURAL%20MAGE-00d9ff?style=for-the-badge&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/GUILD-HABILELABS-a855f7?style=for-the-badge&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/GUILD-INFOSYS-a855f7?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=for-the-badge&labelColor=0d1117" />
 </p>
 
@@ -41,7 +41,7 @@
 
 ```diff
 + [MAIN QUEST]   Build AI that actually ships to production     ██████████░░  in progress
-+ [MAIN QUEST]   Level up at Habilelabs                         ████████░░░░  in progress
++ [MAIN QUEST]   Level up at Infosys                            ████████░░░░  in progress
 ! [SIDE QUEST]   Predict the F1 race winner better than the pundits
 ! [SIDE QUEST]   Finish the anime watchlist (spoiler: impossible)
 - [LOCKED]       ??? — reach LVL 30 to reveal
