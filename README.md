@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/badge/CLASS-NEURAL%20MAGE-00d9ff?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/GUILD-INFOSYS-a855f7?style=for-the-badge&labelColor=0d1117" />
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff9c?style=for-the-badge&labelColor=0d1117" />
+  <a href="https://www.linkedin.com/in/parth-gupta-9872a21a5"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
 </p>
 
 ---
