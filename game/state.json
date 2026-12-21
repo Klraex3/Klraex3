@@ -1,0 +1,22 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "moves": 0,
+  "stats": {
+    "player_wins": 0,
+    "bot_wins": 0,
+    "draws": 0,
+    "games": 0
+  },
+  "hall_of_fame": [],
+  "recent": []
+}
