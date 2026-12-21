@@ -22,12 +22,12 @@
 <!-- TTT:START -->
 <div align="center">
 
-**🤖 Bot played top-left. Your turn!**
+**🎮 NEW GAME: your move, click any square!**
 
 | | | |
 |:-:|:-:|:-:|
-| ⭕ | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C1&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C2&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> |
-| <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C3&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | ❌ | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C5&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> |
+| <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C0&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C1&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C2&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> |
+| <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C3&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C4&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C5&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> |
 | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C6&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C7&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> | <a href="https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cmove%7C8&body=%F0%9F%8E%AE+Just+press+**Create**+and+wait+about+30+seconds+for+the+bot+to+reply.">⬛</a> |
 
 🧑 You are **❌** &nbsp;·&nbsp; 🤖 Bot is **⭕** &nbsp;·&nbsp; [🔄 Start a new game](https://github.com/Klraex3/Klraex3/issues/new?title=ttt%7Cnew&body=%F0%9F%94%84+Press+**Create**+to+reset+the+board.)
@@ -40,8 +40,7 @@
 
 | When (UTC) | Player | Move |
 |:-:|:-:|:-:|
-| 2026-12-21 06:42 | 🤖 bot | ⭕ top-left |
-| 2026-12-21 06:42 | @Klraex3 | ❌ center |
+| — | — | no moves yet, be the first! |
 
 </details>
 </div>
