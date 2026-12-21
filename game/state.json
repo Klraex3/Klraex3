@@ -1,10 +1,10 @@
 {
   "board": [
+    "O",
     "",
     "",
     "",
-    "",
-    "",
+    "X",
     "",
     "",
     "",
@@ -18,5 +18,16 @@
     "games": 0
   },
   "hall_of_fame": [],
-  "recent": []
+  "recent": [
+    {
+      "when": "2026-12-21 06:42",
+      "user": "bot",
+      "what": "\u2b55 top-left"
+    },
+    {
+      "when": "2026-12-21 06:42",
+      "user": "Klraex3",
+      "what": "\u274c center"
+    }
+  ]
 }
